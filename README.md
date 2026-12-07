@@ -21,6 +21,7 @@ A curated list of awesome Model Context Protocol (MCP) clients.
 
 * [r/mcp Reddit](https://www.reddit.com/r/mcp)
 * [Discord Server](https://glama.ai/mcp/discord)
+* [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 
 ## Clients
 
